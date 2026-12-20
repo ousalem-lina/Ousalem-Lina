@@ -11,7 +11,6 @@
 - 🎓 Currently pursuing a Master 1 in Systems & Telecommunications.
 - 🔌 Passionate about Embedded Systems and hardware prototyping.
 - 🐍 Learning Python programming (beginner, building step by step).
-- 🎨 Enthusiastic about Design and creating clean visuals.
 - ✨ Always curious, always learning, and always creating!
 
 ### 🛠️ Tech & Tools I'm Exploring
@@ -19,8 +18,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Embedded_Systems-00599C?style=for-the-badge&logo=arduino&logoColor=white" alt="Embedded Systems" />
   <img src="https://img.shields.io/badge/Telecommunications-2C3E50?style=for-the-badge&logo=signal&logoColor=white" alt="Telecommunications" />
-  <img src="https://img.shields.io/badge/Design-FF61F6?style=for-the-badge&logo=canva&logoColor=white" alt="Design" />
-</p>
+
 
 ---
 
