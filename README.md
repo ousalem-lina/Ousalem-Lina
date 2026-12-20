@@ -3,7 +3,6 @@
 <div align="center">
   <h1>Hi there, I'm Lina 👋</h1>
   <h3>Master 1 Student in Systems & Telecommunications 📡</h3>
-  <p><i>Bridging engineering, embedded systems, and creative design.</i></p>
 </div>
 
 ---
