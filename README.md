@@ -4,9 +4,9 @@
 Master 1 Student in Systems & Telecommunications.
 
 ## 🔭 Interests & Skills
-- 🔌 Embedded systems
-- 🐍 Python programming (beginner)
-- 🎨 Design
+- 🔌 Interested in Embedded systems 
+- 🐍 Python programming & 🎨 Design (beginner)
+
 
 ---
 
