@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**ousalem-lina/Ousalem-Lina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there 👋, I'm Lina
 
-Here are some ideas to get you started:
+Master 1 Student in Systems & Telecommunications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Interests & Skills
+- 🔌 Embedded systems
+- 🐍 Python programming (beginner)
+- 🎨 Design
+
+---
+
+*Always learning, always building.*
+
